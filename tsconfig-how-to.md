@@ -15,8 +15,8 @@ The tsconfig.json file has two consumers: broccoli pipeline and IDEs. To get pro
       "<app name>/config/*": ["config/*"],
       "<app name>/tests/*": ["tests/*"],
       "<app name>/*": ["app/*"],
-      "npm:*": ["local-types/*"],
-      "*": ["local-types/*"]
+      "npm:*": ["local-types/*", "node_modules/@types/*"],
+      "*": ["local-types/*", "node_modules/@types/*"]
     }
   },
   "include": [
